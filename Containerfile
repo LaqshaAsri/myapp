@@ -3,8 +3,8 @@ FROM python:3.12-slim
 WORKDIR /app 
  
 # curl dipakai untuk health check 
-RUN apt-get update \ 
-    && apt-get install -y --no-install-recommends curl \ 
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends curl \
     && rm -rf /var/lib/apt/lists/* 
  
 # Salin requirements dulu agar layer cache efisien 
